@@ -1,0 +1,102 @@
+[
+  {
+    "transaction_id": "TXN-001",
+    "account_id": "ACC-7741",
+    "vendor": "CloudHost Pro",
+    "doc_type": "invoice",
+    "document_id": "INV-88421-B",
+    "po_number": "PO-2026-441",
+    "amount_usd": 4850.00,
+    "date": "2026-12-03",
+    "description": "Monthly hosting, November 2026",
+    "account_age_days": 540,
+    "prior_transaction_count": 38,
+    "related_documents": [
+      {"doc_type": "invoice", "document_id": "INV-88421-A", "vendor": "CloudHost Pro", "amount_usd": 4850.00, "date": "2026-11-30", "status": "approved_for_payment"}
+    ]
+  },
+  {
+    "transaction_id": "TXN-002",
+    "account_id": "ACC-3382",
+    "vendor": "NimbusDesk Support",
+    "doc_type": "invoice",
+    "document_id": "INV-55102",
+    "po_number": "PO-2026-108",
+    "amount_usd": 10000.00,
+    "date": "2026-12-02",
+    "description": "Tier 2 technical support, 500 tickets, December 2026",
+    "units": 500,
+    "billed_unit_rate_usd": 20.00,
+    "account_age_days": 1200,
+    "prior_transaction_count": 61,
+    "months_with_same_overbilling": 3
+  },
+  {
+    "transaction_id": "TXN-003",
+    "account_id": "ACC-5590",
+    "vendor": "Customer: Orion Retail (own service)",
+    "doc_type": "service_order",
+    "document_id": "SO-20917",
+    "po_number": "PO-2026-887",
+    "amount_usd": 0.00,
+    "date": "2026-11-20",
+    "description": "Data pipeline implementation, order completed in operations",
+    "operations_status": "COMPLETED",
+    "completed_date": "2026-11-20",
+    "invoice_issued": false,
+    "account_age_days": 890,
+    "prior_transaction_count": 24
+  },
+  {
+    "transaction_id": "TXN-004",
+    "account_id": "ACC-6621",
+    "vendor": "SaaSTools Inc.",
+    "doc_type": "recurring_charge",
+    "document_id": "SUB-ST-7712-DEC",
+    "po_number": null,
+    "amount_usd": 1200.00,
+    "date": "2026-12-01",
+    "description": "Enterprise license, 10 seats, recurring monthly charge",
+    "recurring": true,
+    "active_users": 0,
+    "last_login_days_ago": 142,
+    "cost_center": null,
+    "account_age_days": 730,
+    "prior_transaction_count": 23
+  },
+  {
+    "transaction_id": "TXN-005",
+    "account_id": "ACC-9910",
+    "vendor": "SupplyMax Ltd.",
+    "doc_type": "payment",
+    "document_id": "PAY-77310-1",
+    "po_number": "PO-2026-999",
+    "amount_usd": 2300.00,
+    "date": "2026-12-04",
+    "description": "Payment for partial delivery 1 of 2",
+    "delivery_ref": "REM-7731-1",
+    "account_age_days": 180,
+    "prior_transaction_count": 9,
+    "related_documents": [
+      {"doc_type": "payment", "document_id": "PAY-77310-2", "vendor": "SupplyMax Ltd.", "amount_usd": 2300.00, "date": "2026-12-04", "delivery_ref": "REM-7731-2", "status": "approved_for_payment"}
+    ]
+  },
+  {
+    "transaction_id": "TXN-006",
+    "account_id": "ACC-1101",
+    "vendor": "Customer: Aurora Foods (new account)",
+    "doc_type": "invoice",
+    "document_id": "INV-AF-0001",
+    "po_number": "PO-2026-NEW-01",
+    "amount_usd": 1650.00,
+    "date": "2026-12-04",
+    "description": "First invoice: monthly subscription + implementation surcharge",
+    "line_items": [
+      {"item": "Monthly platform subscription", "amount_usd": 1200.00},
+      {"item": "Implementation surcharge", "amount_usd": 450.00}
+    ],
+    "account_age_days": 4,
+    "prior_transaction_count": 0,
+    "cohort": "mid_market_onboarding"
+  }
+]

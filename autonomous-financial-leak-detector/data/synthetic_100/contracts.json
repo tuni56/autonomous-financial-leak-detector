@@ -1,0 +1,453 @@
+{
+  "contracts": {
+    "PO-S-001": {
+      "vendor": "Cobalt Security",
+      "monthly_amount_usd": 517.59,
+      "duplicate_window_days": 5
+    },
+    "PO-S-002": {
+      "vendor": "Cobalt Security",
+      "monthly_amount_usd": 6187.29,
+      "duplicate_window_days": 5
+    },
+    "PO-S-003": {
+      "vendor": "Northwind Cloud",
+      "monthly_amount_usd": 1115.15,
+      "duplicate_window_days": 5
+    },
+    "PO-S-004": {
+      "vendor": "Lumen Print",
+      "monthly_amount_usd": 6529.37,
+      "duplicate_window_days": 5
+    },
+    "PO-S-005": {
+      "vendor": "Verdant Energy",
+      "monthly_amount_usd": 7342.04,
+      "duplicate_window_days": 5
+    },
+    "PO-S-006": {
+      "vendor": "Orbit Software",
+      "monthly_amount_usd": 2717.48,
+      "duplicate_window_days": 5
+    },
+    "PO-S-007": {
+      "vendor": "Tidewater Freight",
+      "monthly_amount_usd": 1141.43,
+      "duplicate_window_days": 5
+    },
+    "PO-S-008": {
+      "vendor": "Meridian Insurance",
+      "monthly_amount_usd": 4965.18,
+      "duplicate_window_days": 5
+    },
+    "PO-S-009": {
+      "vendor": "Quarry Hosting",
+      "monthly_amount_usd": 8003.43,
+      "duplicate_window_days": 5
+    },
+    "PO-S-010": {
+      "vendor": "BlueRidge Logistics",
+      "monthly_amount_usd": 6052.99,
+      "duplicate_window_days": 5
+    },
+    "PO-S-011": {
+      "vendor": "Verdant Energy",
+      "monthly_amount_usd": 4244.67,
+      "duplicate_window_days": 5
+    },
+    "PO-S-012": {
+      "vendor": "Verdant Energy",
+      "monthly_amount_usd": 6405.84,
+      "duplicate_window_days": 5
+    },
+    "PO-S-013": {
+      "vendor": "Atlas Staffing",
+      "monthly_amount_usd": 1721.6,
+      "duplicate_window_days": 5
+    },
+    "PO-S-014": {
+      "vendor": "Atlas Staffing",
+      "monthly_amount_usd": 6256.14,
+      "duplicate_window_days": 5
+    },
+    "PO-S-015": {
+      "vendor": "Verdant Energy",
+      "monthly_amount_usd": 875.84,
+      "duplicate_window_days": 5
+    },
+    "PO-S-016": {
+      "vendor": "Meridian Insurance",
+      "monthly_amount_usd": 1542.98,
+      "duplicate_window_days": 5
+    },
+    "PO-S-017": {
+      "vendor": "Juniper Labs",
+      "monthly_amount_usd": 4027.37,
+      "duplicate_window_days": 5
+    },
+    "PO-S-018": {
+      "vendor": "Zenith Devices",
+      "monthly_amount_usd": 1090.91,
+      "duplicate_window_days": 5
+    },
+    "PO-S-019": {
+      "vendor": "Granite Office Supply",
+      "monthly_amount_usd": 5488.76,
+      "duplicate_window_days": 5
+    },
+    "PO-S-020": {
+      "vendor": "Verdant Energy",
+      "monthly_amount_usd": 8748.38,
+      "duplicate_window_days": 5
+    },
+    "PO-S-021": {
+      "vendor": "Falcon Courier",
+      "monthly_amount_usd": 6832.64,
+      "duplicate_window_days": 5
+    },
+    "PO-S-022": {
+      "vendor": "Meridian Insurance",
+      "monthly_amount_usd": 328.23,
+      "duplicate_window_days": 5
+    },
+    "PO-S-023": {
+      "vendor": "Cobalt Security",
+      "monthly_amount_usd": 7873.51,
+      "duplicate_window_days": 5
+    },
+    "PO-S-024": {
+      "vendor": "Lumen Print",
+      "monthly_amount_usd": 1629.7,
+      "duplicate_window_days": 5
+    },
+    "PO-S-025": {
+      "vendor": "Orbit Software",
+      "monthly_amount_usd": 4550.87,
+      "duplicate_window_days": 5
+    },
+    "PO-S-026": {
+      "vendor": "Atlas Staffing",
+      "monthly_amount_usd": 7938.68,
+      "duplicate_window_days": 5
+    },
+    "PO-S-027": {
+      "vendor": "Falcon Courier",
+      "monthly_amount_usd": 6962.76,
+      "duplicate_window_days": 5
+    },
+    "PO-S-028": {
+      "vendor": "Verdant Energy",
+      "monthly_amount_usd": 4890.76,
+      "duplicate_window_days": 5
+    },
+    "PO-S-029": {
+      "vendor": "Lumen Print",
+      "monthly_amount_usd": 6502.66,
+      "duplicate_window_days": 5
+    },
+    "PO-S-030": {
+      "vendor": "Harbor Payroll",
+      "monthly_amount_usd": 4227.93,
+      "duplicate_window_days": 5
+    },
+    "PO-S-031": {
+      "vendor": "Juniper Labs",
+      "monthly_amount_usd": 5119.12,
+      "duplicate_window_days": 5
+    },
+    "PO-S-032": {
+      "vendor": "BlueRidge Logistics",
+      "monthly_amount_usd": 2291.79,
+      "duplicate_window_days": 5
+    },
+    "PO-S-033": {
+      "vendor": "Verdant Energy",
+      "monthly_amount_usd": 6120.11,
+      "duplicate_window_days": 5
+    },
+    "PO-S-034": {
+      "vendor": "Juniper Labs",
+      "monthly_amount_usd": 5313.04,
+      "duplicate_window_days": 5
+    },
+    "PO-S-035": {
+      "vendor": "Cobalt Security",
+      "monthly_amount_usd": 1143.3,
+      "duplicate_window_days": 5
+    },
+    "PO-S-036": {
+      "vendor": "BlueRidge Logistics",
+      "monthly_amount_usd": 6158.27,
+      "duplicate_window_days": 5
+    },
+    "PO-S-037": {
+      "vendor": "Cobalt Security",
+      "monthly_amount_usd": 1867.61,
+      "duplicate_window_days": 5
+    },
+    "PO-S-038": {
+      "vendor": "Meridian Insurance",
+      "monthly_amount_usd": 1873.94,
+      "duplicate_window_days": 5
+    },
+    "PO-S-039": {
+      "vendor": "Atlas Staffing",
+      "monthly_amount_usd": 1414.71,
+      "duplicate_window_days": 5
+    },
+    "PO-S-040": {
+      "vendor": "Tidewater Freight",
+      "monthly_amount_usd": 511.85,
+      "duplicate_window_days": 5
+    },
+    "PO-S-041": {
+      "vendor": "Lumen Print",
+      "monthly_amount_usd": 1697.35,
+      "duplicate_window_days": 5
+    },
+    "PO-S-042": {
+      "vendor": "BlueRidge Logistics",
+      "monthly_amount_usd": 3712.98,
+      "duplicate_window_days": 5
+    },
+    "PO-S-043": {
+      "vendor": "Helix Analytics",
+      "monthly_amount_usd": 876.87,
+      "duplicate_window_days": 5
+    },
+    "PO-S-044": {
+      "vendor": "Atlas Staffing",
+      "monthly_amount_usd": 3769.86,
+      "duplicate_window_days": 5
+    },
+    "PO-S-045": {
+      "vendor": "Orbit Software",
+      "total_amount_usd": 7582.12,
+      "partial_deliveries_allowed": true
+    },
+    "PO-S-046": {
+      "vendor": "Keystone Legal",
+      "total_amount_usd": 4526.24,
+      "partial_deliveries_allowed": true
+    },
+    "PO-S-047": {
+      "vendor": "Helix Analytics",
+      "total_amount_usd": 5040.86,
+      "partial_deliveries_allowed": true
+    },
+    "PO-S-048": {
+      "vendor": "Redwood Catering",
+      "total_amount_usd": 3423.92,
+      "partial_deliveries_allowed": true
+    },
+    "PO-S-049": {
+      "vendor": "Harbor Payroll",
+      "monthly_amount_usd": 764.93,
+      "duplicate_window_days": 5
+    },
+    "PO-S-050": {
+      "vendor": "Falcon Courier",
+      "monthly_amount_usd": 1990.22,
+      "duplicate_window_days": 5
+    },
+    "PO-S-051": {
+      "vendor": "Verdant Energy",
+      "monthly_amount_usd": 4894.9,
+      "duplicate_window_days": 5
+    },
+    "PO-S-052": {
+      "vendor": "Verdant Energy",
+      "monthly_amount_usd": 1065.92,
+      "duplicate_window_days": 5
+    },
+    "PO-S-053": {
+      "vendor": "Meridian Insurance",
+      "monthly_amount_usd": 5278.95,
+      "duplicate_window_days": 5
+    },
+    "PO-S-054": {
+      "vendor": "BlueRidge Logistics",
+      "monthly_amount_usd": 7627.14,
+      "duplicate_window_days": 5
+    },
+    "PO-S-055": {
+      "vendor": "BlueRidge Logistics",
+      "monthly_amount_usd": 8161.07,
+      "duplicate_window_days": 5
+    },
+    "PO-S-056": {
+      "vendor": "Falcon Courier",
+      "monthly_amount_usd": 8038.32,
+      "duplicate_window_days": 5
+    },
+    "PO-S-057": {
+      "vendor": "Pioneer Telecom",
+      "monthly_amount_usd": 8015.75,
+      "duplicate_window_days": 5
+    },
+    "PO-S-058": {
+      "vendor": "Atlas Staffing",
+      "monthly_amount_usd": 2914.49,
+      "duplicate_window_days": 5
+    },
+    "PO-S-059": {
+      "vendor": "Meridian Insurance",
+      "monthly_amount_usd": 3602.16,
+      "duplicate_window_days": 5
+    },
+    "PO-S-060": {
+      "vendor": "Orbit Software",
+      "monthly_amount_usd": 3012.41,
+      "duplicate_window_days": 5
+    },
+    "PO-S-061": {
+      "vendor": "Tidewater Freight",
+      "monthly_amount_usd": 6340.0,
+      "duplicate_window_days": 5
+    },
+    "PO-S-062": {
+      "vendor": "Pioneer Telecom",
+      "list_unit_rate_usd": 19.8,
+      "contracted_unit_rate_usd": 18.0
+    },
+    "PO-S-063": {
+      "vendor": "Granite Office Supply",
+      "list_unit_rate_usd": 13.2,
+      "contracted_unit_rate_usd": 12.0
+    },
+    "PO-S-064": {
+      "vendor": "Harbor Payroll",
+      "list_unit_rate_usd": 16.5,
+      "contracted_unit_rate_usd": 15.0
+    },
+    "PO-S-065": {
+      "vendor": "Cobalt Security",
+      "list_unit_rate_usd": 19.8,
+      "contracted_unit_rate_usd": 18.0
+    },
+    "PO-S-066": {
+      "vendor": "Summit Facilities",
+      "list_unit_rate_usd": 24.2,
+      "contracted_unit_rate_usd": 22.0
+    },
+    "PO-S-067": {
+      "vendor": "Tidewater Freight",
+      "list_unit_rate_usd": 13.2,
+      "contracted_unit_rate_usd": 12.0
+    },
+    "PO-S-068": {
+      "vendor": "Meridian Insurance",
+      "list_unit_rate_usd": 24.2,
+      "contracted_unit_rate_usd": 22.0
+    },
+    "PO-S-069": {
+      "vendor": "Keystone Legal",
+      "list_unit_rate_usd": 19.8,
+      "contracted_unit_rate_usd": 18.0
+    },
+    "PO-S-070": {
+      "vendor": "Atlas Staffing",
+      "list_unit_rate_usd": 16.5,
+      "contracted_unit_rate_usd": 15.0
+    },
+    "PO-S-071": {
+      "vendor": "Helix Analytics",
+      "list_unit_rate_usd": 24.2,
+      "contracted_unit_rate_usd": 22.0
+    },
+    "PO-S-072": {
+      "vendor": "Atlas Staffing",
+      "list_unit_rate_usd": 13.2,
+      "contracted_unit_rate_usd": 12.0
+    },
+    "PO-S-073": {
+      "customer": "Echo Media",
+      "contracted_amount_usd": 15007.4,
+      "billing_trigger": "service_order_completed"
+    },
+    "PO-S-074": {
+      "customer": "Echo Media",
+      "contracted_amount_usd": 29660.99,
+      "billing_trigger": "service_order_completed"
+    },
+    "PO-S-075": {
+      "customer": "Polar Foods",
+      "contracted_amount_usd": 25255.94,
+      "billing_trigger": "service_order_completed"
+    },
+    "PO-S-076": {
+      "customer": "Sunrise Hotels",
+      "contracted_amount_usd": 23442.78,
+      "billing_trigger": "service_order_completed"
+    },
+    "PO-S-077": {
+      "customer": "Sunrise Hotels",
+      "contracted_amount_usd": 8565.82,
+      "billing_trigger": "service_order_completed"
+    },
+    "PO-S-078": {
+      "customer": "Polar Foods",
+      "contracted_amount_usd": 21430.59,
+      "billing_trigger": "service_order_completed"
+    },
+    "PO-S-079": {
+      "customer": "Ridge Builders",
+      "contracted_amount_usd": 13641.68,
+      "billing_trigger": "service_order_completed"
+    },
+    "PO-S-080": {
+      "customer": "Polar Foods",
+      "contracted_amount_usd": 15355.43,
+      "billing_trigger": "service_order_completed"
+    },
+    "PO-S-081": {
+      "customer": "Nova Pharma",
+      "contracted_amount_usd": 27138.72,
+      "billing_trigger": "service_order_completed"
+    },
+    "PO-S-082": {
+      "customer": "Cedar Schools",
+      "contracted_amount_usd": 20728.46,
+      "billing_trigger": "service_order_completed"
+    },
+    "PO-S-083": {
+      "customer": "Nova Pharma",
+      "contracted_amount_usd": 16955.46,
+      "billing_trigger": "service_order_completed"
+    },
+    "PO-S-096": {
+      "customer": "Polar Foods",
+      "signed_monthly_amount_usd": 1438.23,
+      "implementation_fee_agreed": false
+    },
+    "PO-S-097": {
+      "customer": "Sunrise Hotels",
+      "signed_monthly_amount_usd": 1444.54,
+      "implementation_fee_agreed": false
+    },
+    "PO-S-098": {
+      "customer": "Polar Foods",
+      "signed_monthly_amount_usd": 1681.72,
+      "implementation_fee_agreed": false
+    },
+    "PO-S-099": {
+      "customer": "Vector Autos",
+      "signed_monthly_amount_usd": 1547.04,
+      "implementation_fee_agreed": false
+    },
+    "PO-S-100": {
+      "customer": "Polar Foods",
+      "signed_monthly_amount_usd": 2494.61,
+      "implementation_fee_agreed": false
+    }
+  },
+  "cohorts": {
+    "mid_market_onboarding": {
+      "avg_first_invoice_usd": 1500.0,
+      "p95_first_invoice_usd": 2600.0,
+      "typical_implementation_fee_usd": 0.0
+    }
+  },
+  "reference_date": "2026-12-08",
+  "_note": "SYNTHETIC stress-test data. Not real."
+}

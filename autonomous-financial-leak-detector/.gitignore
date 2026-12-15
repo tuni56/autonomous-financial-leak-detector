@@ -19,3 +19,10 @@ infra/lambda_payload.zip
 
 # KMS policy (may contain account-specific ARNs)
 kms-policy.json
+
+# Demo reviewer decisions
+data/review_log.jsonl
+data/synthetic_100/review_log.jsonl
+
+# Real customer exports: never commit
+data/SF Service Agreement.csv

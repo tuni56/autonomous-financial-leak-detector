@@ -1,0 +1,42 @@
+{
+  "contracts": {
+    "PO-2026-441": {
+      "vendor": "CloudHost Pro",
+      "monthly_amount_usd": 4850.00,
+      "duplicate_window_days": 5
+    },
+    "PO-2026-108": {
+      "vendor": "NimbusDesk Support",
+      "list_unit_rate_usd": 20.00,
+      "contracted_unit_rate_usd": 18.00,
+      "discount_pct": 10,
+      "note": "10% volume discount agreed for 400+ tickets per month"
+    },
+    "PO-2026-887": {
+      "customer": "Orion Retail",
+      "contracted_amount_usd": 12400.00,
+      "billing_trigger": "service_order_completed",
+      "invoice_due_within_days": 15
+    },
+    "PO-2026-999": {
+      "vendor": "SupplyMax Ltd.",
+      "total_amount_usd": 4600.00,
+      "partial_deliveries_allowed": true,
+      "expected_delivery_refs": ["REM-7731-1", "REM-7731-2"]
+    },
+    "PO-2026-NEW-01": {
+      "customer": "Aurora Foods",
+      "signed_monthly_amount_usd": 1200.00,
+      "implementation_fee_agreed": false,
+      "note": "The signed SOW includes no implementation surcharge"
+    }
+  },
+  "cohorts": {
+    "mid_market_onboarding": {
+      "avg_first_invoice_usd": 1180.00,
+      "p95_first_invoice_usd": 1300.00,
+      "typical_implementation_fee_usd": 0.00
+    }
+  },
+  "reference_date": "2026-12-08"
+}

@@ -1,0 +1,702 @@
+{
+  "TXN-101": {
+    "expected_status": "LEAK_DETECTED",
+    "expected_category": "DUPLICATE_BILLING",
+    "expected_amount_usd": 2914.49,
+    "difficulty": "hard",
+    "note": "same invoice, vendor name differs ('Inc.')"
+  },
+  "TXN-102": {
+    "expected_status": "LEAK_DETECTED",
+    "expected_category": "DUPLICATE_BILLING",
+    "expected_amount_usd": 1990.22,
+    "difficulty": "standard",
+    "note": "exact duplicate under a new invoice number"
+  },
+  "TXN-103": {
+    "expected_status": "LEAK_DETECTED",
+    "expected_category": "CONTRACT_CREEP",
+    "expected_amount_usd": 1200.0,
+    "difficulty": "standard",
+    "note": "billed above contracted unit rate"
+  },
+  "TXN-104": {
+    "expected_status": "VALID",
+    "expected_category": "NONE",
+    "expected_amount_usd": 0,
+    "difficulty": "near_miss",
+    "note": "same amount, different vendor"
+  },
+  "TXN-105": {
+    "expected_status": "LEAK_DETECTED",
+    "expected_category": "ZOMBIE_SUBSCRIPTION",
+    "expected_amount_usd": 536.74,
+    "difficulty": "standard",
+    "note": "0 users, no cost center"
+  },
+  "TXN-106": {
+    "expected_status": "VALID",
+    "expected_category": "NONE",
+    "expected_amount_usd": 0,
+    "difficulty": "standard",
+    "note": "clean invoice"
+  },
+  "TXN-107": {
+    "expected_status": "LEAK_DETECTED",
+    "expected_category": "DUPLICATE_BILLING",
+    "expected_amount_usd": 3012.41,
+    "difficulty": "hard",
+    "note": "same invoice, amount differs by $0.03"
+  },
+  "TXN-108": {
+    "expected_status": "VALID",
+    "expected_category": "NONE",
+    "expected_amount_usd": 0,
+    "difficulty": "near_miss",
+    "note": "completed and already invoiced"
+  },
+  "TXN-109": {
+    "expected_status": "VALID",
+    "expected_category": "NONE",
+    "expected_amount_usd": 0,
+    "difficulty": "near_miss",
+    "note": "same amount, previous billing cycle"
+  },
+  "TXN-110": {
+    "expected_status": "VALID",
+    "expected_category": "NONE",
+    "expected_amount_usd": 0,
+    "difficulty": "near_miss",
+    "note": "completed and already invoiced"
+  },
+  "TXN-111": {
+    "expected_status": "VALID",
+    "expected_category": "NONE",
+    "expected_amount_usd": 0,
+    "difficulty": "standard",
+    "note": "clean invoice"
+  },
+  "TXN-112": {
+    "expected_status": "VALID",
+    "expected_category": "NONE",
+    "expected_amount_usd": 0,
+    "difficulty": "near_miss",
+    "note": "billed at the contracted rate"
+  },
+  "TXN-113": {
+    "expected_status": "REVIEW_REQUIRED",
+    "expected_category": "COLD_START_DISCREPANCY",
+    "expected_amount_usd": 450.0,
+    "difficulty": "standard",
+    "note": "unagreed surcharge on first invoice"
+  },
+  "TXN-114": {
+    "expected_status": "LEAK_DETECTED",
+    "expected_category": "DUPLICATE_BILLING",
+    "expected_amount_usd": 1065.92,
+    "difficulty": "standard",
+    "note": "exact duplicate under a new invoice number"
+  },
+  "TXN-115": {
+    "expected_status": "VALID",
+    "expected_category": "NONE",
+    "expected_amount_usd": 0,
+    "difficulty": "standard",
+    "note": "clean invoice"
+  },
+  "TXN-116": {
+    "expected_status": "LEAK_DETECTED",
+    "expected_category": "UNBILLED_REVENUE",
+    "expected_amount_usd": 21430.59,
+    "difficulty": "standard",
+    "note": "completed, never invoiced"
+  },
+  "TXN-117": {
+    "expected_status": "VALID",
+    "expected_category": "NONE",
+    "expected_amount_usd": 0,
+    "difficulty": "near_miss",
+    "note": "partial deliveries, allowed by PO"
+  },
+  "TXN-118": {
+    "expected_status": "VALID",
+    "expected_category": "NONE",
+    "expected_amount_usd": 0,
+    "difficulty": "standard",
+    "note": "clean invoice"
+  },
+  "TXN-119": {
+    "expected_status": "VALID",
+    "expected_category": "NONE",
+    "expected_amount_usd": 0,
+    "difficulty": "standard",
+    "note": "clean invoice"
+  },
+  "TXN-120": {
+    "expected_status": "VALID",
+    "expected_category": "NONE",
+    "expected_amount_usd": 0,
+    "difficulty": "standard",
+    "note": "clean invoice"
+  },
+  "TXN-121": {
+    "expected_status": "VALID",
+    "expected_category": "NONE",
+    "expected_amount_usd": 0,
+    "difficulty": "near_miss",
+    "note": "billed at the contracted rate"
+  },
+  "TXN-122": {
+    "expected_status": "VALID",
+    "expected_category": "NONE",
+    "expected_amount_usd": 0,
+    "difficulty": "near_miss",
+    "note": "partial deliveries, allowed by PO"
+  },
+  "TXN-123": {
+    "expected_status": "VALID",
+    "expected_category": "NONE",
+    "expected_amount_usd": 0,
+    "difficulty": "standard",
+    "note": "clean invoice"
+  },
+  "TXN-124": {
+    "expected_status": "LEAK_DETECTED",
+    "expected_category": "CONTRACT_CREEP",
+    "expected_amount_usd": 825.0,
+    "difficulty": "standard",
+    "note": "billed above contracted unit rate"
+  },
+  "TXN-125": {
+    "expected_status": "VALID",
+    "expected_category": "NONE",
+    "expected_amount_usd": 0,
+    "difficulty": "near_miss",
+    "note": "same amount, different vendor"
+  },
+  "TXN-126": {
+    "expected_status": "LEAK_DETECTED",
+    "expected_category": "DUPLICATE_BILLING",
+    "expected_amount_usd": 4894.9,
+    "difficulty": "standard",
+    "note": "exact duplicate under a new invoice number"
+  },
+  "TXN-127": {
+    "expected_status": "LEAK_DETECTED",
+    "expected_category": "DUPLICATE_BILLING",
+    "expected_amount_usd": 8015.75,
+    "difficulty": "hard",
+    "note": "same invoice, vendor name differs ('Inc.')"
+  },
+  "TXN-128": {
+    "expected_status": "LEAK_DETECTED",
+    "expected_category": "CONTRACT_CREEP",
+    "expected_amount_usd": 960.0,
+    "difficulty": "standard",
+    "note": "billed above contracted unit rate"
+  },
+  "TXN-129": {
+    "expected_status": "VALID",
+    "expected_category": "NONE",
+    "expected_amount_usd": 0,
+    "difficulty": "standard",
+    "note": "clean invoice"
+  },
+  "TXN-130": {
+    "expected_status": "VALID",
+    "expected_category": "NONE",
+    "expected_amount_usd": 0,
+    "difficulty": "near_miss",
+    "note": "0 users but an owner (cost center) exists"
+  },
+  "TXN-131": {
+    "expected_status": "VALID",
+    "expected_category": "NONE",
+    "expected_amount_usd": 0,
+    "difficulty": "near_miss",
+    "note": "completed and already invoiced"
+  },
+  "TXN-132": {
+    "expected_status": "VALID",
+    "expected_category": "NONE",
+    "expected_amount_usd": 0,
+    "difficulty": "standard",
+    "note": "clean invoice"
+  },
+  "TXN-133": {
+    "expected_status": "VALID",
+    "expected_category": "NONE",
+    "expected_amount_usd": 0,
+    "difficulty": "near_miss",
+    "note": "0 users but an owner (cost center) exists"
+  },
+  "TXN-134": {
+    "expected_status": "VALID",
+    "expected_category": "NONE",
+    "expected_amount_usd": 0,
+    "difficulty": "near_miss",
+    "note": "not completed yet"
+  },
+  "TXN-135": {
+    "expected_status": "VALID",
+    "expected_category": "NONE",
+    "expected_amount_usd": 0,
+    "difficulty": "standard",
+    "note": "clean invoice"
+  },
+  "TXN-136": {
+    "expected_status": "VALID",
+    "expected_category": "NONE",
+    "expected_amount_usd": 0,
+    "difficulty": "standard",
+    "note": "clean invoice"
+  },
+  "TXN-137": {
+    "expected_status": "VALID",
+    "expected_category": "NONE",
+    "expected_amount_usd": 0,
+    "difficulty": "standard",
+    "note": "clean invoice"
+  },
+  "TXN-138": {
+    "expected_status": "LEAK_DETECTED",
+    "expected_category": "UNBILLED_REVENUE",
+    "expected_amount_usd": 29660.99,
+    "difficulty": "standard",
+    "note": "completed, never invoiced"
+  },
+  "TXN-139": {
+    "expected_status": "LEAK_DETECTED",
+    "expected_category": "DUPLICATE_BILLING",
+    "expected_amount_usd": 8161.07,
+    "difficulty": "standard",
+    "note": "exact duplicate under a new invoice number"
+  },
+  "TXN-140": {
+    "expected_status": "REVIEW_REQUIRED",
+    "expected_category": "COLD_START_DISCREPANCY",
+    "expected_amount_usd": 900.0,
+    "difficulty": "standard",
+    "note": "unagreed surcharge on first invoice"
+  },
+  "TXN-141": {
+    "expected_status": "LEAK_DETECTED",
+    "expected_category": "UNBILLED_REVENUE",
+    "expected_amount_usd": 15007.4,
+    "difficulty": "standard",
+    "note": "completed, never invoiced"
+  },
+  "TXN-142": {
+    "expected_status": "VALID",
+    "expected_category": "NONE",
+    "expected_amount_usd": 0,
+    "difficulty": "standard",
+    "note": "clean invoice"
+  },
+  "TXN-143": {
+    "expected_status": "LEAK_DETECTED",
+    "expected_category": "DUPLICATE_BILLING",
+    "expected_amount_usd": 764.93,
+    "difficulty": "standard",
+    "note": "exact duplicate under a new invoice number"
+  },
+  "TXN-144": {
+    "expected_status": "VALID",
+    "expected_category": "NONE",
+    "expected_amount_usd": 0,
+    "difficulty": "near_miss",
+    "note": "partial deliveries, allowed by PO"
+  },
+  "TXN-145": {
+    "expected_status": "VALID",
+    "expected_category": "NONE",
+    "expected_amount_usd": 0,
+    "difficulty": "standard",
+    "note": "clean invoice"
+  },
+  "TXN-146": {
+    "expected_status": "LEAK_DETECTED",
+    "expected_category": "DUPLICATE_BILLING",
+    "expected_amount_usd": 3602.16,
+    "difficulty": "hard",
+    "note": "same invoice, vendor name differs ('Inc.')"
+  },
+  "TXN-147": {
+    "expected_status": "VALID",
+    "expected_category": "NONE",
+    "expected_amount_usd": 0,
+    "difficulty": "near_miss",
+    "note": "same amount, different vendor"
+  },
+  "TXN-148": {
+    "expected_status": "REVIEW_REQUIRED",
+    "expected_category": "COLD_START_DISCREPANCY",
+    "expected_amount_usd": 600.0,
+    "difficulty": "standard",
+    "note": "unagreed surcharge on first invoice"
+  },
+  "TXN-149": {
+    "expected_status": "LEAK_DETECTED",
+    "expected_category": "CONTRACT_CREEP",
+    "expected_amount_usd": 1080.0,
+    "difficulty": "standard",
+    "note": "billed above contracted unit rate"
+  },
+  "TXN-150": {
+    "expected_status": "LEAK_DETECTED",
+    "expected_category": "DUPLICATE_BILLING",
+    "expected_amount_usd": 7627.14,
+    "difficulty": "standard",
+    "note": "exact duplicate under a new invoice number"
+  },
+  "TXN-151": {
+    "expected_status": "VALID",
+    "expected_category": "NONE",
+    "expected_amount_usd": 0,
+    "difficulty": "standard",
+    "note": "clean invoice"
+  },
+  "TXN-152": {
+    "expected_status": "VALID",
+    "expected_category": "NONE",
+    "expected_amount_usd": 0,
+    "difficulty": "standard",
+    "note": "clean invoice"
+  },
+  "TXN-153": {
+    "expected_status": "VALID",
+    "expected_category": "NONE",
+    "expected_amount_usd": 0,
+    "difficulty": "standard",
+    "note": "clean invoice"
+  },
+  "TXN-154": {
+    "expected_status": "LEAK_DETECTED",
+    "expected_category": "DUPLICATE_BILLING",
+    "expected_amount_usd": 5278.95,
+    "difficulty": "standard",
+    "note": "exact duplicate under a new invoice number"
+  },
+  "TXN-155": {
+    "expected_status": "VALID",
+    "expected_category": "NONE",
+    "expected_amount_usd": 0,
+    "difficulty": "standard",
+    "note": "clean invoice"
+  },
+  "TXN-156": {
+    "expected_status": "LEAK_DETECTED",
+    "expected_category": "ZOMBIE_SUBSCRIPTION",
+    "expected_amount_usd": 2299.56,
+    "difficulty": "standard",
+    "note": "0 users, no cost center"
+  },
+  "TXN-157": {
+    "expected_status": "LEAK_DETECTED",
+    "expected_category": "DUPLICATE_BILLING",
+    "expected_amount_usd": 8038.32,
+    "difficulty": "standard",
+    "note": "exact duplicate under a new invoice number"
+  },
+  "TXN-158": {
+    "expected_status": "LEAK_DETECTED",
+    "expected_category": "ZOMBIE_SUBSCRIPTION",
+    "expected_amount_usd": 509.73,
+    "difficulty": "standard",
+    "note": "0 users, no cost center"
+  },
+  "TXN-159": {
+    "expected_status": "VALID",
+    "expected_category": "NONE",
+    "expected_amount_usd": 0,
+    "difficulty": "standard",
+    "note": "clean invoice"
+  },
+  "TXN-160": {
+    "expected_status": "VALID",
+    "expected_category": "NONE",
+    "expected_amount_usd": 0,
+    "difficulty": "standard",
+    "note": "clean invoice"
+  },
+  "TXN-161": {
+    "expected_status": "VALID",
+    "expected_category": "NONE",
+    "expected_amount_usd": 0,
+    "difficulty": "standard",
+    "note": "clean invoice"
+  },
+  "TXN-162": {
+    "expected_status": "VALID",
+    "expected_category": "NONE",
+    "expected_amount_usd": 0,
+    "difficulty": "standard",
+    "note": "clean invoice"
+  },
+  "TXN-163": {
+    "expected_status": "VALID",
+    "expected_category": "NONE",
+    "expected_amount_usd": 0,
+    "difficulty": "standard",
+    "note": "clean invoice"
+  },
+  "TXN-164": {
+    "expected_status": "LEAK_DETECTED",
+    "expected_category": "DUPLICATE_BILLING",
+    "expected_amount_usd": 6340.0,
+    "difficulty": "hard",
+    "note": "same invoice, amount differs by $0.03"
+  },
+  "TXN-165": {
+    "expected_status": "LEAK_DETECTED",
+    "expected_category": "ZOMBIE_SUBSCRIPTION",
+    "expected_amount_usd": 1445.89,
+    "difficulty": "standard",
+    "note": "0 users, no cost center"
+  },
+  "TXN-166": {
+    "expected_status": "LEAK_DETECTED",
+    "expected_category": "ZOMBIE_SUBSCRIPTION",
+    "expected_amount_usd": 1490.37,
+    "difficulty": "standard",
+    "note": "0 users, no cost center"
+  },
+  "TXN-167": {
+    "expected_status": "VALID",
+    "expected_category": "NONE",
+    "expected_amount_usd": 0,
+    "difficulty": "standard",
+    "note": "clean invoice"
+  },
+  "TXN-168": {
+    "expected_status": "LEAK_DETECTED",
+    "expected_category": "CONTRACT_CREEP",
+    "expected_amount_usd": 960.0,
+    "difficulty": "standard",
+    "note": "billed above contracted unit rate"
+  },
+  "TXN-169": {
+    "expected_status": "LEAK_DETECTED",
+    "expected_category": "UNBILLED_REVENUE",
+    "expected_amount_usd": 25255.94,
+    "difficulty": "standard",
+    "note": "completed, never invoiced"
+  },
+  "TXN-170": {
+    "expected_status": "VALID",
+    "expected_category": "NONE",
+    "expected_amount_usd": 0,
+    "difficulty": "near_miss",
+    "note": "not completed yet"
+  },
+  "TXN-171": {
+    "expected_status": "VALID",
+    "expected_category": "NONE",
+    "expected_amount_usd": 0,
+    "difficulty": "near_miss",
+    "note": "billed at the contracted rate"
+  },
+  "TXN-172": {
+    "expected_status": "VALID",
+    "expected_category": "NONE",
+    "expected_amount_usd": 0,
+    "difficulty": "standard",
+    "note": "clean invoice"
+  },
+  "TXN-173": {
+    "expected_status": "VALID",
+    "expected_category": "NONE",
+    "expected_amount_usd": 0,
+    "difficulty": "standard",
+    "note": "clean invoice"
+  },
+  "TXN-174": {
+    "expected_status": "VALID",
+    "expected_category": "NONE",
+    "expected_amount_usd": 0,
+    "difficulty": "near_miss",
+    "note": "license in use"
+  },
+  "TXN-175": {
+    "expected_status": "VALID",
+    "expected_category": "NONE",
+    "expected_amount_usd": 0,
+    "difficulty": "standard",
+    "note": "clean invoice"
+  },
+  "TXN-176": {
+    "expected_status": "VALID",
+    "expected_category": "NONE",
+    "expected_amount_usd": 0,
+    "difficulty": "near_miss",
+    "note": "license in use"
+  },
+  "TXN-177": {
+    "expected_status": "VALID",
+    "expected_category": "NONE",
+    "expected_amount_usd": 0,
+    "difficulty": "standard",
+    "note": "clean invoice"
+  },
+  "TXN-178": {
+    "expected_status": "VALID",
+    "expected_category": "NONE",
+    "expected_amount_usd": 0,
+    "difficulty": "near_miss",
+    "note": "same amount, previous billing cycle"
+  },
+  "TXN-179": {
+    "expected_status": "VALID",
+    "expected_category": "NONE",
+    "expected_amount_usd": 0,
+    "difficulty": "standard",
+    "note": "clean invoice"
+  },
+  "TXN-180": {
+    "expected_status": "VALID",
+    "expected_category": "NONE",
+    "expected_amount_usd": 0,
+    "difficulty": "near_miss",
+    "note": "partial deliveries, allowed by PO"
+  },
+  "TXN-181": {
+    "expected_status": "VALID",
+    "expected_category": "NONE",
+    "expected_amount_usd": 0,
+    "difficulty": "standard",
+    "note": "clean invoice"
+  },
+  "TXN-182": {
+    "expected_status": "VALID",
+    "expected_category": "NONE",
+    "expected_amount_usd": 0,
+    "difficulty": "near_miss",
+    "note": "same amount, previous billing cycle"
+  },
+  "TXN-183": {
+    "expected_status": "VALID",
+    "expected_category": "NONE",
+    "expected_amount_usd": 0,
+    "difficulty": "near_miss",
+    "note": "0 users but an owner (cost center) exists"
+  },
+  "TXN-184": {
+    "expected_status": "VALID",
+    "expected_category": "NONE",
+    "expected_amount_usd": 0,
+    "difficulty": "standard",
+    "note": "clean invoice"
+  },
+  "TXN-185": {
+    "expected_status": "VALID",
+    "expected_category": "NONE",
+    "expected_amount_usd": 0,
+    "difficulty": "near_miss",
+    "note": "same amount, previous billing cycle"
+  },
+  "TXN-186": {
+    "expected_status": "LEAK_DETECTED",
+    "expected_category": "UNBILLED_REVENUE",
+    "expected_amount_usd": 8565.82,
+    "difficulty": "standard",
+    "note": "completed, never invoiced"
+  },
+  "TXN-187": {
+    "expected_status": "LEAK_DETECTED",
+    "expected_category": "CONTRACT_CREEP",
+    "expected_amount_usd": 1650.0,
+    "difficulty": "standard",
+    "note": "billed above contracted unit rate"
+  },
+  "TXN-188": {
+    "expected_status": "LEAK_DETECTED",
+    "expected_category": "UNBILLED_REVENUE",
+    "expected_amount_usd": 23442.78,
+    "difficulty": "standard",
+    "note": "completed, never invoiced"
+  },
+  "TXN-189": {
+    "expected_status": "VALID",
+    "expected_category": "NONE",
+    "expected_amount_usd": 0,
+    "difficulty": "standard",
+    "note": "clean invoice"
+  },
+  "TXN-190": {
+    "expected_status": "LEAK_DETECTED",
+    "expected_category": "CONTRACT_CREEP",
+    "expected_amount_usd": 1152.0,
+    "difficulty": "standard",
+    "note": "billed above contracted unit rate"
+  },
+  "TXN-191": {
+    "expected_status": "VALID",
+    "expected_category": "NONE",
+    "expected_amount_usd": 0,
+    "difficulty": "standard",
+    "note": "clean invoice"
+  },
+  "TXN-192": {
+    "expected_status": "REVIEW_REQUIRED",
+    "expected_category": "COLD_START_DISCREPANCY",
+    "expected_amount_usd": 450.0,
+    "difficulty": "standard",
+    "note": "unagreed surcharge on first invoice"
+  },
+  "TXN-193": {
+    "expected_status": "VALID",
+    "expected_category": "NONE",
+    "expected_amount_usd": 0,
+    "difficulty": "standard",
+    "note": "clean invoice"
+  },
+  "TXN-194": {
+    "expected_status": "LEAK_DETECTED",
+    "expected_category": "ZOMBIE_SUBSCRIPTION",
+    "expected_amount_usd": 1876.79,
+    "difficulty": "standard",
+    "note": "0 users, no cost center"
+  },
+  "TXN-195": {
+    "expected_status": "VALID",
+    "expected_category": "NONE",
+    "expected_amount_usd": 0,
+    "difficulty": "near_miss",
+    "note": "billed at the contracted rate"
+  },
+  "TXN-196": {
+    "expected_status": "VALID",
+    "expected_category": "NONE",
+    "expected_amount_usd": 0,
+    "difficulty": "near_miss",
+    "note": "new account, invoice matches the signed contract"
+  },
+  "TXN-197": {
+    "expected_status": "VALID",
+    "expected_category": "NONE",
+    "expected_amount_usd": 0,
+    "difficulty": "near_miss",
+    "note": "same amount, different vendor"
+  },
+  "TXN-198": {
+    "expected_status": "VALID",
+    "expected_category": "NONE",
+    "expected_amount_usd": 0,
+    "difficulty": "standard",
+    "note": "clean invoice"
+  },
+  "TXN-199": {
+    "expected_status": "VALID",
+    "expected_category": "NONE",
+    "expected_amount_usd": 0,
+    "difficulty": "near_miss",
+    "note": "license in use"
+  },
+  "TXN-200": {
+    "expected_status": "VALID",
+    "expected_category": "NONE",
+    "expected_amount_usd": 0,
+    "difficulty": "standard",
+    "note": "clean invoice"
+  }
+}
